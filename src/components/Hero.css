@@ -1,0 +1,32 @@
+.Hero {
+    /*background-image: url('/imagenes/portada1.jpg');*/
+    /*background-image: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600');*/
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+}
+
+.Hero-overlay {
+    background-color: rgba (0,0,0,0.6);
+    color: white;
+    text-align: center;
+    padding: 40px 60p;
+    border-radius: 8px;
+
+}
+
+.Hero-overlay h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
+}
+
+.Hero-overlay p {
+    font-size: 1.2rem;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
+}
+
+

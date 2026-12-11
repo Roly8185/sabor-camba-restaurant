@@ -1,0 +1,18 @@
+.QuienesSomos {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    text-align: ceter;
+}
+
+.QuienesSomos h2 {
+    color: #7a3b1e;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.QuienesSomos p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #333;
+}

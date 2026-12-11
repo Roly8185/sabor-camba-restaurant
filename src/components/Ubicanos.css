@@ -1,0 +1,34 @@
+.Ubicanos {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.Ubicanos h2 {
+    color: #7a3b1e;
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.Ubicanos p {
+    font-size: 1.1rem;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.Mapa-container {
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+.Ver-mapa-link {
+    color: #7a3b1e;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.Ver-mapa-link:hover {
+    text-decoration: underline;
+}
